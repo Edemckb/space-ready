@@ -1,8 +1,13 @@
 # space-ready
 
+[![CI](https://github.com/Edemckb/space-ready/actions/workflows/ci.yml/badge.svg)](https://github.com/Edemckb/space-ready/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 `space-ready` is an offline preflight CLI for Hugging Face Spaces repositories.
 
 It catches common configuration and repository problems before a push triggers a remote build.
+
+This is an independent community project and is not affiliated with or endorsed by Hugging Face.
 
 ## Why this exists
 
@@ -58,4 +63,3 @@ space-ready --strict examples/gradio-space
 ## License
 
 MIT
-
